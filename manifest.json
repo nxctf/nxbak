@@ -2,19 +2,19 @@
   "version": 1,
   "tool": "nxbak",
   "backup_type": "daily",
-  "created_at": "2026-12-02T23:50:21Z",
+  "created_at": "2026-12-04T02:49:44Z",
   "source_type": "supabase",
   "compression": "gzip",
   "encrypted": true,
   "files": [
     {
       "name": "database.dump.gz.enc",
-      "sha256": "7608c509d35ccbe7e36e21c4bf8a4f9f7fd9980bf3f1cb0175e64378ece378c2",
+      "sha256": "f6fb69b94df70584db20b3ba9b409d3635216e71f730e25d16dfcfd6dbf7014a",
       "size": 164642
     },
     {
       "name": "auth.dump.gz.enc",
-      "sha256": "bd90cd9b0474744fa51a13a55e3b45729476364e37f53cbc36a7c685bc0eb7e9",
+      "sha256": "ada15d773840691f10f2369301fcf543183c4cc9864a4a5c94e79347804264a5",
       "size": 143482
     }
   ],
